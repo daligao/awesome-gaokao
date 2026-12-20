@@ -33,6 +33,7 @@ A curated list of open-source tools, exam banks, learning methods, and resources
 - [carden](https://github.com/alyssaxuu/carden) ⭐486 — 带间隔重复和游戏化机制的闪卡工具，开源可自托管。间隔重复是目前科学证明最有效的记忆方法之一，适合背高考词汇和公式。
 - [gaokao_tutor](https://github.com/chipfighter/gaokao_tutor) ⭐60 — 基于 LangGraph 的高考辅导 Agent，集成情感识别、RAG 试卷检索与个性化学习规划。
 - [education-skills](https://github.com/flysheep-ai/education-skills) ⭐80 — Claude Code 教育类 Skills 集合，含各科辅导和学习支持工具，可接入 AI 对话式辅导。
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 📐 数学 · Math
 
